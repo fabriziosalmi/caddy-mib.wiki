@@ -1,0 +1,1 @@
+Caddy MIB · [README](https://github.com/fabriziosalmi/caddy-mib#readme) · [Releases](https://github.com/fabriziosalmi/caddy-mib/releases) · [Report a bug](https://github.com/fabriziosalmi/caddy-mib/issues/new) · AGPL-3.0
